@@ -93,3 +93,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices
 (elegoo-homeassistant, MIT): [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+ELEGOO and its logo are trademarks of Shenzhen Elegoo Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Shenzhen Elegoo Technology Co., Ltd.

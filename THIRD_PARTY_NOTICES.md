@@ -52,3 +52,5 @@ runtime dependency from npm with its own license file.
 
 `src/publisher.js` comes from an integration of the same author, under the
 Apache License 2.0 of this repository.
+
+ELEGOO and its logo are trademarks of Shenzhen Elegoo Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Shenzhen Elegoo Technology Co., Ltd.

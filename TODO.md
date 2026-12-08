@@ -173,3 +173,4 @@ up to date at the end of every milestone.
 ## Next patch
 
 - Migration review minors: see `_lots/migration-reviews/w13-gladys-elegoo-r3.md`.
+- 2026-12-08 — Logo: forbidden; https://www.elegoo.com/pages/terms (Intellectual Property: 'ELEGOO and its logos' are trademarks; no display or distribution of trademarks and logos without prior written authorization); holder Shenzhen Elegoo Technology Co., Ltd. (provider named in the same terms, with its affiliates).

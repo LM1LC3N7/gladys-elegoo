@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for ELEGOO in the documentation
+
 ## [0.1.3] - 2026-11-24
 
 ### Changed

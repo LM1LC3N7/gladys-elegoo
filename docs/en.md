@@ -117,3 +117,5 @@ Safety rules:
 Everything stays on your local network: Gladys talks to the printers directly
 (WebSocket on port 3030, UDP on port 3000). Nothing is sent to Elegoo or to
 anyone else.
+
+ELEGOO and its logo are trademarks of Shenzhen Elegoo Technology Co., Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Shenzhen Elegoo Technology Co., Ltd.
